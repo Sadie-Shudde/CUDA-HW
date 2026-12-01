@@ -51,6 +51,11 @@
  8. Used __launch_bounds__ and unroll of 16 on the inner loop
  9. Used cuda fast math in compilation
  
+ 
+ ALSO EZRA WON DANCING WITH THE STARS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ His leg came off in the free style and he recovered so well!!!! It was amazing 10 out of 10
+ https://www.youtube.com/watch?v=328beFwwY-0
 */
 
 // Include files
